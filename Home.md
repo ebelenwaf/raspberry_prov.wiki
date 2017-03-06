@@ -1,6 +1,6 @@
 #Exploring Provenance-aware applications in Embedded systems.
  
-This Project explores the applications of provenance on memory constrained embedded systems.It contains code for collecting provenance capture on a Raspberry Pi using [barectf](https://github.com/efficios/barectf). It also contains code for the conversion of barectf to Prov-DM and the storage of Prov-DM into Neo4j graph database.
+This Project explores the applications of provenance on memory constrained embedded systems.It contains code for collecting provenance capture on a Raspberry Pi using [barectf](https://github.com/efficios/barectf). It also contains code for the conversion of barectf to Prov-DM and the storage of Prov-DM into [Neo4j] (https://neo4j.com/download/) graph database.
 
 ##May 2016: Unsuccessful installation of barectf application run on TM4C board.
 
