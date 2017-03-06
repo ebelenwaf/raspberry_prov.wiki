@@ -4,13 +4,13 @@ This Project explores the applications of provenance on memory constrained embed
 
 ####Contributors
 
-* Ebelechukwu Nwafor (Lead)
+* **Ebelechukwu Nwafor** (Lead)
 
-* Dr. Gedare Bloom
+* **[Dr. Gedare Bloom](http://www.cs.cea.howard.edu/user/45)**
 
-* Andre Campbell
+* **Andre Campbell**
 
-* David Hill
+* **David Hill**
 
 ##May 2016: Unsuccessful installation of barectf application on TM4C board.
 
