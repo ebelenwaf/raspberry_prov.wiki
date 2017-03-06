@@ -1,5 +1,5 @@
-#RASPBERRY_PROV
-
+#Exploring Provenance-aware applications in memory constrained Embedded systems.
+ 
 This Project explores the applications of provenance on memory constrained embedded systems.It contains code for collecting provenance capture on a Raspberry Pi using barectf. It also contains code for the conversion of barectf to ProvDM and the storage of ProvDM into Neo4j graph database.
 
 ##summer 2016: Was unsuccessful in installing having barectf application run on TM4C board.
