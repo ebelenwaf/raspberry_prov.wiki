@@ -4,15 +4,15 @@ This Project explores the applications of provenance on memory constrained embed
 
 ####Contributors
 
-1.  Ebelechukwu Nwafor (Lead)
+* Ebelechukwu Nwafor (Lead)
 
-2.  Dr. Gedare Bloom
+* Dr. Gedare Bloom
 
-3.  Andre Campbell
+* Andre Campbell
 
-4.  David Hill
+* David Hill
 
-##May 2016: Unsuccessful installation of barectf application run on TM4C board.
+##May 2016: Unsuccessful installation of barectf application on TM4C board.
 
 Leornardo and I tried to collect barectf trace using a sample blinker application. We tried to have a light blinker application run on the TI TM4C board but this attempt proved unsuccessful. We installed the necessary drivers and included the barectf (barectf.h, barectf.c, etc) libraries. A detailed instruction on how to run this sample application is listed [here](https://bitbucket.org/hu_temp/tm4c_barectf) . 
 P.S: My attempt is not over, I shall try this again sometime in the future *feeling hopeful* :/
