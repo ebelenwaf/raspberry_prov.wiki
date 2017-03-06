@@ -16,7 +16,9 @@ I was able to successfully get barectf installed and running on the raspberry Pi
 Barectf contains tools to help generate events. barectf.c contains functions for each event generated in which can be included in the application in which trace data is collected. Barectf.c also contains functions to initialize barectf context, open and close packets. The event function begins with a prefix barectf_ and contains parameters for
 
 
-events are specified in the YAML configuration file.The barectf YAML configuration file is the only input the barectf command-line tool needs in order to generate the corresponding CTF metadata and C files.  It is run using the following commands:    barectf config.yaml
+events are specified in the YAML configuration file.The barectf YAML configuration file is the only input the barectf command-line tool needs in order to generate the corresponding CTF metadata and C files.  It is run using the following commands:  
+  
+    barectf config.yaml
 
 
 Events define the data format in which traces are collected in. Barectf allows primitive data format such as strings, arrays, struct, int, uint and bits. More details on how to generate and specify events are listed in [here](https://github.com/efficios/barectf/wiki/Event-object)
