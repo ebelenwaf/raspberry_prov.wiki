@@ -1,8 +1,8 @@
-#Exploring Provenance-aware applications in memory constrained Embedded systems.
+#Exploring Provenance-aware applications in Embedded systems.
  
-This Project explores the applications of provenance on memory constrained embedded systems.It contains code for collecting provenance capture on a Raspberry Pi using barectf. It also contains code for the conversion of barectf to ProvDM and the storage of ProvDM into Neo4j graph database.
+This Project explores the applications of provenance on memory constrained embedded systems.It contains code for collecting provenance capture on a Raspberry Pi using barectf. It also contains code for the conversion of barectf to Prov-DM and the storage of Prov-DM into Neo4j graph database.
 
-##summer 2016: Unsuccessful in installing having barectf application run on TM4C board.
+##May 2016: Unsuccessful in installing having barectf application run on TM4C board.
 
 Leornardo and I tried to collect barectf trace using a sample blinker application. We tried to have a light blinker application run on the TI TM4C board but this attempt proved unsuccessful. We installed the necessary drivers and included the barectf (barectf.h, barectf.c, etc) libraries. A detailed instruction on how to run this sample application is listed [here](https://bitbucket.org/hu_temp/tm4c_barectf) . P.S: My attempt is not over, I shall try this again sometime in the future *feeling hopeful* :/
 
@@ -11,7 +11,7 @@ Leornardo and I tried to collect barectf trace using a sample blinker applicatio
 I was able to successfully get barectf installed and running on the raspberry Pi 3. I ran the examples on the development wiki and it worked like a charm. I proceeded to modify the code on the example to suit our need.  I was able to create a sample application using the temperature and humidity sensor that generates readings. I created an event containing fields temperature, humidity, device_info, sensor_info. Information on how to create barectf events and how to run the application are listed below:
 
 
-### Generating Events
+## Generating Events
 
 Barectf contains tools to help generate events. barectf.c contains functions for each event generated in which can be included in the application in which trace data is collected. Barectf.c also contains functions to initialize barectf context, open and close packets. The event function begins with a prefix barectf_ and contains parameters for
 
