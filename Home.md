@@ -8,6 +8,13 @@ Leornardo and I tried to collect barectf trace using a sample blinker applicatio
 
 ## December 2016: Installed barectf on raspberry Pi:
 
-I was able to successfully get barectf installed and running on the raspberry Pi 3. I ran the examples on the development wiki and it worked like a charm. I proceeded to modify the code on the example to suit our need.  I was able to create a sample application using the temperature and humidity sensor that generates readings. I created an event containing fields temperature, humidity, device_info, sensor_info. 
+I was able to successfully get barectf installed and running on the raspberry Pi 3. I ran the examples on the development wiki and it worked like a charm. I proceeded to modify the code on the example to suit our need.  I was able to create a sample application using the temperature and humidity sensor that generates readings. I created an event containing fields temperature, humidity, device_info, sensor_info. Information on how to create barectf events and how to run the application are listed below:
 
+
+### Generating Events
+
+Barectf contains tools to help generate events. barectf.c contains functions for each event generated in which can be included in the application in which trace data is collected. The event function begins with a prefix barectf_ and contains parameters for
+
+
+events are specified in the YAML configuration file.The barectf YAML configuration file is the only input the barectf command-line tool needs in order to generate the corresponding CTF metadata and C files.  It is run using the following commands:    barectf config.yaml
 
