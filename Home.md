@@ -35,4 +35,14 @@ events are specified in the YAML configuration file.The barectf YAML configurati
 Events define the data format in which traces are collected in. Barectf allows primitive data format such as strings, arrays, struct, int, uint and bits. More details on how to generate and specify events are listed in [here](https://github.com/efficios/barectf/wiki/Event-object)
 
 
+## March 2017 : CTF to PROV-DM Conversion and Neo4j
+We are still in the process of creating code that converts ctf trace readings to PROV-DM. I have outlined how this mapping will look like on paper but we still need to successfully implement it programatically. Using provneo4j library we can store provenance data in a graph database. Below are some of the steps in installing neo4j
+
+* run `pip install provneo4j-api`. This install the required module in the python path.
+
+* We can now import the library in our code using `from provneo4j.api import Api` and use the code `api = Api(username="your_neo4j_username", password="your_password")` to connect to the neo4j database. More information can be found on the documentation at http://provneo4j.readthedocs.io/en/latest/
+
+
+
+
 
