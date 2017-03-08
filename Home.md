@@ -42,6 +42,7 @@ We are still in the process of creating code that converts ctf trace readings to
 
 * We can now import the library in our code using `from provneo4j.api import Api` and use the code `api = Api(username="your_neo4j_username", password="your_password")` to connect to the neo4j database. More information can be found on the documentation at http://provneo4j.readthedocs.io/en/latest/
 
+We also had difficulty importing prov and babeltrace module in the same program. This was as a result of babeltrace only works for python library >=3 and prov works for 2.7 and since we had both running on our system whenever i issued a command to install prov module using `pip install prov`, it automatically installs to the defauly version (2.7). This can be overwritten by using the command `python3.5 -m pip install prov`
 
 
 
