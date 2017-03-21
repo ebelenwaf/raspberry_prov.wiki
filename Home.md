@@ -1,8 +1,8 @@
-#Exploring Provenance-aware applications on Embedded systems.
+# Exploring Provenance-aware applications on Embedded systems.
  
 This Project explores the applications of provenance on memory constrained embedded systems. It contains code for collecting provenance capture on a Raspberry Pi using [barectf](https://github.com/efficios/barectf). It also contains code for the conversion of barectf to Prov-DM and the storage of Prov-DM into [Neo4j] (https://neo4j.com/download/) graph database.
 
-####Contributors
+#### Contributors
 
 * **Ebelechukwu Nwafor** (Lead)
 
@@ -12,7 +12,7 @@ This Project explores the applications of provenance on memory constrained embed
 
 * **David Hill**
 
-##May 2016: Unsuccessful installation of barectf application on TM4C board.
+## May 2016: Unsuccessful installation of barectf application on TM4C board.
 
 Leornardo and I tried to collect barectf trace using a sample blinker application. We tried to have a light blinker application run on the TI TM4C board but this attempt proved unsuccessful. We installed the necessary drivers and included the barectf (barectf.h, barectf.c, etc) libraries. A detailed instruction on how to run this sample application is listed [here](https://bitbucket.org/hu_temp/tm4c_barectf) . 
 P.S: I am still not completely sure why this was unsuccessful. My attempt is not over, I shall try this again sometime in the future *feeling hopeful* 
