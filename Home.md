@@ -48,9 +48,8 @@ We also had difficulty importing prov and babeltrace module in the same program.
 ## March 2017 Successfully converted CTF to PROV-DM 
 
 
-## October 2017 Made changes to the sample application and Prov to CTF converter.
+## October 2017 Made changes to the sample application and CTF to Provenance converter.
 
-changed the application used from `temp.c` to `sample_c.c`. The DHT_22 sensor reads temperature and humidity fine without using wiringPi libraries.
-
+changed the application used from `temp.c` to `sample_c.c`. The DHT_22 sensor reads temperature and humidity fine without using wiringPi libraries. Modified CTF to Provenance Converter to allow each activity to be represented by various events. The previous code collapsed the activities to one due to the dictionary data structure used.
 
 
