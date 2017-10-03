@@ -48,7 +48,9 @@ We also had difficulty importing prov and babeltrace module in the same program.
 ## March 2017 Successfully converted CTF to PROV-DM 
 
 
-## october 2017: made changes to the sample application and Prov to CTF converter.
+## October 2017 Made changes to the sample application and Prov to CTF converter.
+
+changed the application used from `temp.c` to `sample_c.c`. The DHT_22 sensor reads temperature and humidity fine without using wiringPi libraries.
 
 
 
